@@ -1,2 +1,2 @@
-# cache key v2: previous entry captured ~2KB (capture defect under diagnosis)
+# cache key v3: r18 capture predates ogre#257 (manifest-only snapshot)
 numpy<2,>=1.26
