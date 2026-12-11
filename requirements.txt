@@ -1,1 +1,2 @@
-numpy>=1.26,<2
+# cache key v2: previous entry captured ~2KB (capture defect under diagnosis)
+numpy<2,>=1.26
